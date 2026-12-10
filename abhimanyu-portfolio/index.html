@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Abhimanyu Datta — Robotics &amp; Automation</title>
+    <meta name="description" content="First-year Robotics & Automation student. Two robots built, 2nd in AI, IoT & Emerging Technology at Jugaad Mela 5.0, RoboSoccer semi-finalist at PECFEST'26. Looking for an internship or project team." />
+    <meta name="theme-color" content="#121310" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <script>
+      document.documentElement.classList.add("js");
+      // first paint in the right mode: stored choice, else the system setting
+      try {
+        var m = localStorage.getItem("theme");
+        if (m !== "light" && m !== "dark") m = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        document.documentElement.dataset.theme = m;
+        document.documentElement.style.colorScheme = m;
+        if (m === "light") document.documentElement.style.background = "#f6f2e8";
+      } catch (e) {}
+    </script>
+    <style>
+      html{background:#121310}
+      body{margin:0;color:#ece9df;font:400 17px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <main style="max-width:680px;margin:0 auto;padding:12vh 24px">
+        <p>Abhimanyu Datta, first-year Robotics &amp; Automation student</p>
+        <h1 style="font:800 40px/1.1 'Bricolage Grotesque',sans-serif">I like it when my code makes something move.</h1>
+        <p>I have built two robots (a line follower on an Arduino Nano and a maze solver on a Raspberry Pi Pico), placed 2nd in AI, IoT &amp; Emerging Technology at Jugaad Mela 5.0 (IIT Ropar), and reached the RoboSoccer semi-finals at PECFEST’26. I also wrote Rhat-Box and Rust-Search-Engine in Rust and Simple-Banking in Java. I’m looking for an internship or a project team.</p>
+        <p><a href="mailto:abhimanyudatta628@gmail.com?subject=Internship%20enquiry">Email me</a> · <a href="https://linkedin.com/in/abhimanyudatta">LinkedIn</a> · <a href="https://github.com/AbhimayuDatta">GitHub</a> · <a href="tel:+919434474049">+91 94344 74049</a> · <a href="/cv.pdf" download>Download CV (PDF)</a></p>
+        <p>The interactive demos (sensor array, maze runs, Rhat-Box chat, search engine) need JavaScript.</p>
+      </main>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

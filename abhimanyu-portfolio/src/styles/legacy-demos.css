@@ -1,0 +1,425 @@
+/* Extracted unchanged from the original index.html: styles the demo markup that the original scripts drive. */
+.small {
+        font-size: 15px;
+        color: var(--mut);
+      }
+.w {
+        background: var(--panel);
+        border: 1px solid var(--rule);
+        border-radius: 6px;
+        padding: 28px;
+        position: relative;
+        overflow: hidden;
+      }
+.w::before {
+        content: "";
+        position: absolute;
+        inset: -1px;
+        background: linear-gradient(
+          120deg,
+          transparent 40%,
+          rgba(var(--cu-rgb), .14) 50%,
+          transparent 60%
+        );
+        transform: translateX(-120%);
+        transition: transform 1.2s;
+      }
+.w:hover::before {
+        transform: translateX(120%);
+      }
+.w h3 {
+        font-size: 22px;
+        font-weight: 500;
+      }
+.w p.h {
+        color: var(--mut);
+        font-size: 15.5px;
+        margin: 6px 0 16px;
+      }
+.sens {
+        display: grid;
+        grid-template-columns: repeat(14, 1fr);
+        gap: 5px;
+        height: 110px;
+        align-items: end;
+        margin: 14px 0 8px;
+      }
+.sens i {
+        display: block;
+        height: 100%;
+        background: color-mix(in srgb, var(--rule) 65%, var(--mut));
+        transform: scaleY(0.04);
+        transform-origin: 50% 100%;
+        transition:
+          transform 0.12s,
+          background 0.2s;
+      }
+.sens i.on {
+        background: var(--cu);
+      }
+input[type="range"] {
+        width: 100%;
+        accent-color: var(--cu);
+      }
+.read {
+        display: flex;
+        gap: 34px;
+        flex-wrap: wrap;
+        margin-top: 14px;
+        font-size: 15px;
+        align-items: flex-end;
+      }
+.read b {
+        display: block;
+        font:
+          500 28px "Bricolage Grotesque",
+          sans-serif;
+      }
+.row {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-bottom: 14px;
+        align-items: center;
+      }
+.row button,
+      .chip label {
+        font: inherit;
+        font-size: 15.5px;
+        color: var(--ink);
+        background: transparent;
+        border: 1px solid var(--rule);
+        border-radius: 4px;
+        padding: 9px 16px;
+        cursor: pointer;
+        transition:
+          border-color 0.2s,
+          background 0.2s;
+      }
+.row button[aria-pressed="true"],
+      .chip input:checked + label {
+        border-color: var(--cu);
+        background: color-mix(in srgb, var(--cu) 15%, var(--bg));
+      }
+.row button:hover,
+      .chip label:hover {
+        border-color: var(--mut);
+      }
+.chip {
+        display: inline-block;
+        margin: 0 8px 8px 0;
+      }
+.chip input {
+        position: absolute;
+        opacity: 0;
+      }
+.chip input:focus-visible + label {
+        outline: 3px solid var(--cu);
+        outline-offset: 3px;
+      }
+fieldset {
+        border: 0;
+        padding: 0;
+      }
+legend {
+        font-size: 15px;
+        color: var(--mut);
+        margin-bottom: 8px;
+      }
+svg.v {
+        width: 100%;
+        max-width: 460px;
+        display: block;
+        margin: 0 auto;
+      }
+.msg {
+        min-height: 3em;
+        font-size: 16px;
+      }
+.att {
+        animation: swap 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+      }
+@keyframes swap {
+        from {
+          opacity: 0;
+          transform: translateX(40px);
+        }
+      }
+.wh {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: spin 3s linear infinite;
+      }
+@keyframes spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+.sr {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        white-space: nowrap;
+      }
+/* animated border on the demo panels: spins on hover, focus, and while a maze run plays */
+      @property --a {
+        syntax: "<angle>";
+        initial-value: 0deg;
+        inherits: false;
+      }
+.w::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: inherit;
+        padding: 1px;
+        background: conic-gradient(
+          from var(--a),
+          transparent 0 62%,
+          var(--cu) 82%,
+          transparent 100%
+        );
+        -webkit-mask:
+          linear-gradient(#000 0 0) content-box,
+          linear-gradient(#000 0 0);
+        -webkit-mask-composite: xor;
+        mask:
+          linear-gradient(#000 0 0) content-box,
+          linear-gradient(#000 0 0);
+        mask-composite: exclude;
+        opacity: 0;
+        transition: opacity 0.4s;
+        animation: spinb 5s linear infinite paused;
+        pointer-events: none;
+      }
+.w:hover::after,
+      .w:focus-within::after,
+      .w.run::after {
+        opacity: 0.9;
+        animation-play-state: running;
+      }
+@keyframes spinb {
+        to {
+          --a: 360deg;
+        }
+      }
+.row button:active {
+        transform: scale(0.97);
+      }
+.mzinfo {
+        margin-left: auto;
+      }
+.fin {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: pulse 1.8s ease-in-out infinite;
+      }
+@keyframes pulse {
+        50% {
+          transform: scale(1.22);
+          opacity: 0.4;
+        }
+      }
+/* Rhat-Box panel */
+      .rbgrid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+        gap: 18px;
+      }
+.rbhead {
+        font-size: 13px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--mut);
+        margin-bottom: 8px;
+      }
+.rbhead span {
+        text-transform: none;
+        letter-spacing: 0;
+        color: var(--cu2);
+        margin-left: 6px;
+      }
+.rblog,
+      .rbmsgs {
+        background: var(--well);
+        border: 1px solid var(--rule);
+        border-radius: 4px;
+        overflow: auto;
+        overscroll-behavior: contain;
+      }
+.rblog {
+        height: 250px;
+        padding: 10px 12px;
+        font:
+          13px/1.55 ui-monospace,
+          SFMono-Regular,
+          Menlo,
+          Consolas,
+          monospace;
+        color: var(--ink-soft);
+      }
+.rblog b {
+        color: var(--cu2);
+        font-weight: 500;
+      }
+.rbmsgs {
+        list-style: none;
+        padding: 8px 12px;
+        height: 190px;
+        margin: 0 0 10px;
+      }
+.rbmsgs:empty::before {
+        content: "Messages appear here and vanish after 20 seconds.";
+        color: var(--mut);
+        font-size: 14px;
+      }
+.rbmsgs li {
+        position: relative;
+        padding: 6px 0 10px;
+        font-size: 15.5px;
+        overflow-wrap: anywhere;
+        transition:
+          opacity 0.4s,
+          transform 0.4s;
+      }
+.rbmsgs li b {
+        color: var(--cu2);
+        font-weight: 500;
+        margin-right: 8px;
+      }
+.rbmsgs li.me b {
+        color: var(--ok);
+      }
+.rbmsgs li::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 3px;
+        height: 2px;
+        width: 100%;
+        background: var(--cu);
+        opacity: 0.5;
+        transform-origin: 0 50%;
+        animation: ttl var(--ttl, 20s) linear forwards;
+      }
+@keyframes ttl {
+        to {
+          transform: scaleX(0);
+        }
+      }
+.rbmsgs li.gone {
+        opacity: 0;
+        transform: translateX(14px);
+      }
+.rbrow {
+        display: flex;
+        gap: 10px;
+      }
+.rbrow input {
+        flex: 1;
+        min-width: 0;
+        font: inherit;
+        font-size: 16px;
+        color: var(--ink);
+        background: var(--well);
+        border: 1px solid var(--rule);
+        border-radius: 4px;
+        padding: 10px 12px;
+      }
+.rbrow input:disabled,
+      .rbrow button:disabled {
+        opacity: 0.5;
+      }
+.rbrow .btn {
+        margin: 0;
+        padding: 10px 20px;
+        border: 0;
+        font: inherit;
+        font-weight: 500;
+        cursor: pointer;
+      }
+/* Rust-Search-Engine panel */
+      .rsres {
+        list-style: none;
+        padding: 8px 12px;
+        height: 250px;
+        margin: 0;
+        background: var(--well);
+        border: 1px solid var(--rule);
+        border-radius: 4px;
+        overflow: auto;
+        overscroll-behavior: contain;
+      }
+.rsres:empty::before {
+        content: "Matches appear here, best first.";
+        color: var(--mut);
+        font-size: 14px;
+      }
+.rsres li {
+        padding: 8px 0;
+        border-bottom: 1px solid color-mix(in srgb, var(--rule) 60%, var(--bg));
+        overflow-wrap: anywhere;
+        animation: up 0.3s both;
+      }
+.rsres li:last-child {
+        border: 0;
+      }
+.rsres li small {
+        display: block;
+        font:
+          12.5px/1.5 ui-monospace,
+          SFMono-Regular,
+          Menlo,
+          Consolas,
+          monospace;
+        color: var(--mut);
+      }
+.rsres li .p {
+        font:
+          14.5px ui-monospace,
+          SFMono-Regular,
+          Menlo,
+          Consolas,
+          monospace;
+        color: var(--ink);
+      }
+.row button:disabled {
+        opacity: 0.5;
+        cursor: default;
+      }
+.rsres li b {
+        font:
+          500 16px "Bricolage Grotesque",
+          system-ui,
+          sans-serif;
+        color: var(--ink);
+      }
+.rsres li .sc {
+        float: right;
+        margin-left: 10px;
+        color: var(--cu2);
+        font:
+          13px ui-monospace,
+          SFMono-Regular,
+          Menlo,
+          Consolas,
+          monospace;
+      }
+.rsres li p {
+        margin: 2px 0 0;
+        font-size: 14px;
+        line-height: 1.5;
+        color: var(--ink-soft);
+      }
+mark.m {
+        background: rgba(var(--cu-rgb), .22);
+        color: var(--cu2);
+        border-radius: 2px;
+        font-weight: 500;
+      }
+.rblog u {
+        text-decoration: none;
+        color: var(--mut);
+      }

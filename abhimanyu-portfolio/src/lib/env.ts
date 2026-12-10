@@ -35,5 +35,5 @@ export function deviceTier(): Tier {
 }
 
 export const PARTICLES: Record<Tier, number> = { high: 150_000, mid: 40_000, low: 12_000 };
-export const AGENTS: Record<Tier, number> = { high: 5, mid: 2, low: 2 };
+export const AGENTS: Record<Tier, number> = { high: 3, mid: 2, low: 2 };
 export const BURST_SCALE: Record<Tier, number> = { high: 1, mid: 0.5, low: 0.25 };

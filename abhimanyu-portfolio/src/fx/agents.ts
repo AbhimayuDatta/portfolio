@@ -30,7 +30,7 @@ export function startAgents(overlay: HTMLElement, count: number): () => void {
 
   const root = document.documentElement;
   root.classList.add("fx");
-  const n = Math.max(1, count > 3 ? 3 : count);
+  const n = Math.max(1,count);
 
   const agents: A[] = Array.from({ length: n }, (_, i) => {
     const el = document.createElement("div");

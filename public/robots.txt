@@ -1,4 +1,28 @@
 User-agent: *
 Allow: /
 
+# Search and user-triggered AI bots: allowed
+User-agent: Googlebot
+Allow: /
+User-agent: Bingbot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: Claude-User
+Allow: /
+
+# AI training bots: allowed here. Change to "Disallow: /" if you prefer
+User-agent: GPTBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
 Sitemap: https://abhimanyudatta.xyz/sitemap.xml

@@ -49,7 +49,7 @@ export default function Hero() {
         )}
       </div>
       <div className="wrap hero-copy">
-        <p className="kick">Abhimanyu Datta, first-year Robotics &amp; Automation student</p>
+        <p className="kick">Abhimanyu Datta, B.Tech Robotics &amp; Automation student at Lovely Professional University (LPU), Phagwara</p>
         <h1 id="h1">I like it when my code makes something move.</h1>
         <p className="sub">
           So far that has meant two robots I built myself, a 2nd place at Jugaad Mela 5.0 (IIT Ropar), a RoboSoccer

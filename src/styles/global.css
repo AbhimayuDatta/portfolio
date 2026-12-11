@@ -146,6 +146,7 @@ details p { padding: 0 0 22px; color: var(--ink2); max-width: 60ch; }
 #cbig { font: 500 clamp(26px, 3vw, 40px)/1.15 var(--head); max-width: 22ch; }
 .contactcard .btn { margin-top: 26px; }
 .links { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 8px 26px; }
+footer a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 footer { border-top: 1px solid var(--rule); padding: 34px 0 60px; color: var(--mut); font-size: 15px; }
 
 /* object click momentum: bodies move only through these variables */

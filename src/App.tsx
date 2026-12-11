@@ -7,6 +7,7 @@ import SoftwareProjects from "./components/SoftwareProjects";
 import Skills from "./components/Skills";
 import NextBuild from "./components/NextBuild";
 import HonestGaps from "./components/HonestGaps";
+import About from "./components/About";
 import FAQ from "./components/FAQ";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
@@ -31,6 +32,7 @@ export default function App() {
         <Skills />
         <NextBuild />
         <HonestGaps />
+        <About />
         <FAQ />
         <Contact />
       </main>

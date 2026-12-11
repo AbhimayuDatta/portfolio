@@ -1,0 +1,20 @@
+# Abhimanyu Datta
+
+> Abhimanyu Datta is a B.Tech Robotics & Automation student at Lovely Professional University (LPU), Phagwara, Punjab, India (batch 2026–2030). He builds line-following and maze-solving robots. This site is his personal portfolio.
+
+## Key facts
+- Name: Abhimanyu Datta
+- Program: B.Tech, Robotics & Automation (Mechatronics, Robotics and Automation Engineering), Lovely Professional University
+- Robots: line follower (Arduino Nano, C), maze solver (Raspberry Pi Pico, MicroPython)
+- Achievements: 2nd place (1st runner up), AI, IoT & Emerging Technology, Jugaad Mela 5.0 (IIT Ropar, 3 November 2026); RoboSoccer semi-finalist, PECFEST'26
+- Not to be confused with other people named Abhimanyu Datta (a Mumbai revenue director, an O.P. Jindal Global University career-services director, a social work academic).
+
+## Pages
+- [About](https://abhimanyudatta.xyz/about/): biography and facts
+- [Projects](https://abhimanyudatta.xyz/projects/): robots and software projects
+- [Achievements](https://abhimanyudatta.xyz/achievements/): competitions and results
+- [CV](https://abhimanyudatta.xyz/cv.pdf): resume (PDF)
+
+## Profiles
+- [LinkedIn](https://www.linkedin.com/in/abhimanyudatta)
+- [GitHub](https://github.com/AbhimayuDatta)
